@@ -1,126 +1,50 @@
-<div align="center">
+# Hi, I'm Nurbol Suyunbekov 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Nurbol%20Suyunbekov&fontAlign=50&fontAlignY=38&color=gradient&fontSize=45&desc=Full-Stack%20Developer%20from%20Kyrgyzstan&descAlignY=60&animation=fadeIn"/>
+**Computer Programming Student · Backend Development · AI/ML**  
+Bishkek, Kyrgyzstan
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Nurbol+%F0%9F%91%8B;Python+%26+Django+Developer;Learning+React+and+PostgreSQL;Building+Full-Stack+Applications;Always+Learning+New+Technologies" />
+I’m a third-year Computer Programming student at Salymbekov University College. I build Python and Django REST projects and practice applied machine learning through coursework. I’m looking for a backend development or AI/ML internship where I can grow by working on real products.
 
-<br>
+## Focus
 
-<img src="https://komarev.com/ghpvc/?username=nuruyql&label=Profile%20Views&style=for-the-badge"/>
+- Backend development with Python, Django REST Framework, REST APIs, and databases
+- Data analysis and machine learning with scikit-learn
+- Linux, operating systems, synchronization, scheduling, and IPC
 
-</div>
+## Tech Stack
 
----
+**Programming:** Python, SQL, C fundamentals, JavaScript fundamentals  
+**Backend:** Django, Django REST Framework, REST APIs, JWT authentication, PostgreSQL, SQLite  
+**AI and data:** Pandas, NumPy, scikit-learn, Matplotlib, EDA, preprocessing, classification, regression, clustering, PCA  
+**Tools:** Git, GitHub, Docker, Linux, Ubuntu, Redis, Celery, React
 
-## 👨‍💻 About Me
+## Selected Projects
 
-```python
-developer = {
-    "name": "Nurbol Suyunbekov",
-    "location": "Bishkek, Kyrgyzstan 🇰🇬",
-    "role": "Full-Stack Developer",
-    "current_focus": [
-        "Python",
-        "Django REST Framework",
-        "PostgreSQL",
-        "React"
-    ],
-    "goal": "Build useful and modern web applications"
-}
-```
+### Suiun Art — E-commerce Platform
 
-- 🔭 I’m currently working on **Django REST Framework projects**
-- 🌱 I’m learning **PostgreSQL, React and backend architecture**
-- 💻 I enjoy building **REST APIs and full-stack applications**
-- 🎯 My goal is to become a professional **Full-Stack Developer**
-- ⚡ I improve my programming skills every day
+A Django REST Framework and React shop I’m building for a family business. It includes a product catalog, cart and checkout, customer accounts, and order history. The project uses PostgreSQL, Docker, Redis/Celery, and email workflows, with server-side order validation and user-specific access controls.
 
----
+### [Phone Shop API](https://github.com/nuruyql/internship)
 
-## 🛠️ Languages and Tools
+A Django REST Framework API with JWT authentication, phone and category management, search, filtering, ordering, pagination, permissions, and image uploads.
 
-<div align="center">
+### [Machine Learning Coursework](https://github.com/nuruyql/machinelearning)
 
-<img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite,html,css,js,react,vite,git,github,postman,vscode,pycharm&perline=7"/>
+Python notebooks covering EDA, preprocessing pipelines, regression, classification, text analysis, feature selection, and model evaluation. A Random Forest reached **0.974 accuracy** in a breast-cancer classification coursework experiment.
 
-</div>
+### [Operating Systems Practicals](https://github.com/nuruyql/oc-practicals)
 
----
+Linux backup and restore tools, SHA-256 file deduplication, disk-allocation simulations, and practical work with synchronization, scheduling, and IPC.
 
-## 📊 GitHub Statistics
+## Education
 
-<div align="center">
+**Salymbekov University College**  
+Computer Programming, third year
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nuruyql&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+## Languages
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuruyql&layout=compact&theme=tokyonight&hide_border=true"/>
+Kyrgyz, Russian, and English
 
-</div>
+## Contact
 
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nuruyql&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nuruyql&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nuruyql&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nuruyql/nuruyql/gh-pages/github-snake-dark.svg" alt="GitHub Snake" />
-</p>
-
-</div>
-
----
-
-## 📫 Contact Me
-
-<div align="center">
-
-<a href="mailto:nurbolsuiunbekov62@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/nuruyql">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 “First, solve the problem. Then, write the code.”
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
-
-</div>
+[Email](mailto:nurbolsuiunbekov62@gmail.com) · [GitHub](https://github.com/nuruyql)
