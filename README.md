@@ -30,13 +30,28 @@ I enjoy designing secure backend systems, working with databases, and turning id
 
 ## Tech stack
 
-| Area | Skills & technologies |
-| :--- | :--- |
-| **Languages** | Python · SQL · C fundamentals · JavaScript fundamentals |
-| **Backend** | Django · Django REST Framework · REST APIs · JWT authentication |
-| **Data & infrastructure** | PostgreSQL · SQLite · Redis · Celery · Docker |
-| **Frontend & tools** | React · Git · GitHub · Linux · Ubuntu |
-| **Machine learning** | Pandas · NumPy · scikit-learn · Matplotlib · EDA · PCA |
+**Backend & databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST-333333?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+
+**Development & tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
+
+**Data & machine learning**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-333333?style=flat-square&logo=scikitlearn&logoColor=F7931E)
 
 ## Featured projects
 
