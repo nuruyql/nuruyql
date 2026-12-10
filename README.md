@@ -1,86 +1,128 @@
-<h1 align="center">Hi, I'm Nurbol Suyunbekov 👋</h1>
-<p align="center"><strong>Python Backend Developer · Computer Science Student</strong><br>Bishkek, Kyrgyzstan</p>
-<p align="center">
-  <a href="mailto:nurbolsuiunbekov62@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white"></a>
-  <img alt="Open to internships" src="https://img.shields.io/badge/Open%20to-Internships-238636?style=flat-square">
-</p>
+<div align="center">
 
-## About me
+# Hey, I'm Nurbol 👋
 
-I'm a third-year Computer Programming student at Salymbekov University College. I enjoy building secure REST APIs, designing database-backed applications, and turning ideas into working products.
+### Python Backend Developer · Computer Science Student
 
-My main focus is backend engineering, with additional interests in mobile development, Linux and applied machine learning.
+*I build practical applications, thoughtful APIs, and tools that solve real problems.*
 
-## Tech stack
+📍 Bishkek, Kyrgyzstan &nbsp;·&nbsp; 🎓 Salymbekov University College
 
-**Backend & databases**
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-21262d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nurbolsuiunbekov62@gmail.com)
+[![Projects](https://img.shields.io/badge/Explore-My_projects-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nuruyql?tab=repositories)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-333333?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-**Development & tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
-
-**Data & machine learning**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-333333?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-
-## Featured projects
-
-### Suiun Art — E-commerce platform
-**In development · Full-stack project**
-
-An online store for a family business, with a product catalog, checkout, customer accounts, order history, email workflows and server-side access controls.
-
-`Django REST Framework` · `React` · `PostgreSQL` · `Docker` · `Redis` · `Celery`
-
-### PhonePick — Mobile application
-**In development · Academic project**
-
-A smartphone discovery and comparison application, designed to help users choose devices based on their preferences and budget.
-
-### [Phone Shop API](https://github.com/nuruyql/internship)
-REST API with JWT authentication, product management, filtering, search, pagination and permissions.
-
-`Python` · `DRF` · `JWT`
-
-### [Machine Learning Coursework](https://github.com/nuruyql/machinelearning)
-Exploratory data analysis, preprocessing, classification, regression and model evaluation. Achieved 97.4% accuracy in a breast-cancer classification coursework experiment using Random Forest.
-
-`Pandas` · `scikit-learn` · `Jupyter`
-
-### [Operating Systems Practicals](https://github.com/nuruyql/oc-practicals)
-Linux experiments covering processes, IPC, synchronization, backup and restore, file deduplication and disk allocation.
-
-`Linux` · `Bash` · `Python`
-
-## Currently learning
-
-- Production-ready backend architecture, API security and deployment
-- Mobile application integration with REST APIs
-- Operating systems and machine learning
-
-## GitHub activity
-
-[View my repositories](https://github.com/nuruyql?tab=repositories) · [View my contribution activity](https://github.com/nuruyql)
-
-## Education & languages
-
-**Salymbekov University College** — Computer Programming, third year
-
-Kyrgyz · Russian · English
+</div>
 
 ---
 
-<p align="center">Open to backend development and AI/ML internships.<br><a href="mailto:nurbolsuiunbekov62@gmail.com">Let's connect</a></p>
+## 👨‍💻 About me
+
+I'm a third-year Computer Programming student with a focus on **Python backend development**.
+
+I enjoy working on real products, from planning database models and designing REST APIs to authentication, background tasks, Docker-based environments, and user-facing features. I also explore **mobile development, Linux, and machine learning**.
+
+- 🔭 **Building:** Suiun Art, an e-commerce platform for a family business.
+- 📱 **Exploring:** PhonePick, a smartphone discovery and comparison app.
+- 🌱 **Learning:** API security, backend architecture, deployment, and applied ML.
+- 🤝 **Open to:** Junior backend roles and software development internships.
+
+## 🧰 Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| **Backend** | Python · Django · Django REST Framework · REST APIs |
+| **Databases & tasks** | PostgreSQL · SQLite · Redis · Celery |
+| **Frontend & mobile** | JavaScript · React · Android development |
+| **Dev tools** | Git · GitHub · Docker · Linux · Bash · Figma |
+| **Data & ML** | Pandas · NumPy · scikit-learn · Matplotlib |
+
+## 🚀 Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ Suiun Art
+**E-commerce platform · In development**
+
+A full-stack store for a family business, including catalog, checkout, customer accounts, order management, and email workflows.
+
+<sub>Python · Django REST · React · PostgreSQL · Docker</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 PhonePick
+**Smartphone discovery app · In development**
+
+An academic project focused on browsing, comparing, and choosing phones using preferences and budgets.
+
+<sub>Mobile UX · API integration · Figma</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 [Phone Shop API](https://github.com/nuruyql/internship)
+**Django REST API**
+
+A backend project featuring JWT authentication, phone and category endpoints, filtering, search, pagination, and permissions.
+
+<sub>Python · Django REST Framework · JWT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [Machine Learning](https://github.com/nuruyql/machinelearning)
+**Notebooks & coursework**
+
+Experiments with EDA, preprocessing, regression, classification, and model evaluation using Python.
+
+<sub>Jupyter · Pandas · scikit-learn</sub>
+
+</td>
+</tr>
+</table>
+
+### 🐧 [Operating Systems Practicals](https://github.com/nuruyql/oc-practicals)
+
+Hands-on Linux work with processes, IPC, synchronization, backup/restore scripts, file deduplication, and disk allocation.
+
+<sub>Linux · Bash · Python</sub>
+
+**[Browse all public repositories →](https://github.com/nuruyql?tab=repositories)**
+
+## 📚 What I'm working on
+
+```text
+Backend engineering   → REST API design · security · testing
+Real-world projects   → e-commerce · mobile integration
+Computer science      → Linux · operating systems · databases
+Machine learning      → data preparation · modeling · evaluation
+```
+
+## 📈 GitHub activity
+
+[![GitHub profile](https://img.shields.io/badge/GitHub-See_my_contributions-21262d?style=flat-square&logo=github&logoColor=white)](https://github.com/nuruyql)
+[![Repositories](https://img.shields.io/badge/Code-Explore_repositories-0969da?style=flat-square)](https://github.com/nuruyql?tab=repositories)
+
+## 🎓 Education & languages
+
+**Salymbekov University College** — Computer Programming, third year
+
+**Languages:** Kyrgyz · Russian · English
+
+---
+
+<div align="center">
+
+### Let's build something useful.
+
+I'm interested in backend development, meaningful projects, and opportunities to learn with a team.
+
+**[Email me](mailto:nurbolsuiunbekov62@gmail.com)** · **[Explore my code](https://github.com/nuruyql?tab=repositories)**
+
+<sub>Thanks for visiting my profile!</sub>
+
+</div>
