@@ -1,9 +1,9 @@
 # Hi, I'm Nurbol Suyunbekov 👋
 
-**Computer Programming Student · Backend Development · AI/ML**  
+**Computer Science Student · Backend Development · AI/ML**  
 Bishkek, Kyrgyzstan
 
-I’m a third-year Computer Programming student at Salymbekov University College. I build Python and Django REST projects and practice applied machine learning through coursework. I’m looking for a backend development or AI/ML internship where I can grow by working on real products.
+I’m a third-year Computer Science student at Salymbekov University College. I build Python and Django REST projects and practice applied machine learning through coursework. I’m looking for a backend development or AI/ML internship where I can grow by working on real products.
 
 ## Focus
 
