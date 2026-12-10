@@ -1,50 +1,86 @@
-# Hi, I'm Nurbol Suyunbekov 👋
+<h1 align="center">Hi, I'm Nurbol Suyunbekov 👋</h1>
+<p align="center"><strong>Python Backend Developer · Computer Science Student</strong><br>Bishkek, Kyrgyzstan</p>
+<p align="center">
+  <a href="mailto:nurbolsuiunbekov62@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white"></a>
+  <img alt="Open to internships" src="https://img.shields.io/badge/Open%20to-Internships-238636?style=flat-square">
+</p>
 
-**Computer Science Student · Backend Development · AI/ML**  
-Bishkek, Kyrgyzstan
+## About me
 
-I’m a third-year Computer Science student at Salymbekov University College. I build Python and Django REST projects and practice applied machine learning through coursework. I’m looking for a backend development or AI/ML internship where I can grow by working on real products.
+I'm a third-year Computer Programming student at Salymbekov University College. I enjoy building secure REST APIs, designing database-backed applications, and turning ideas into working products.
 
-## Focus
+My main focus is backend engineering, with additional interests in mobile development, Linux and applied machine learning.
 
-- Backend development with Python, Django REST Framework, REST APIs, and databases
-- Data analysis and machine learning with scikit-learn
-- Linux, operating systems, synchronization, scheduling, and IPC
+## Tech stack
 
-## Tech Stack
+**Backend & databases**
 
-**Programming:** Python, SQL, C fundamentals, JavaScript fundamentals  
-**Backend:** Django, Django REST Framework, REST APIs, JWT authentication, PostgreSQL, SQLite  
-**AI and data:** Pandas, NumPy, scikit-learn, Matplotlib, EDA, preprocessing, classification, regression, clustering, PCA  
-**Tools:** Git, GitHub, Docker, Linux, Ubuntu, Redis, Celery, React
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST-333333?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
-## Selected Projects
+**Development & tools**
 
-### Suiun Art — E-commerce Platform
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Figma](https://img.shields.io/badge/Figma-333333?style=flat-square&logo=figma&logoColor=white)
 
-A Django REST Framework and React shop I’m building for a family business. It includes a product catalog, cart and checkout, customer accounts, and order history. The project uses PostgreSQL, Docker, Redis/Celery, and email workflows, with server-side order validation and user-specific access controls.
+**Data & machine learning**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-333333?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+
+## Featured projects
+
+### Suiun Art — E-commerce platform
+**In development · Full-stack project**
+
+An online store for a family business, with a product catalog, checkout, customer accounts, order history, email workflows and server-side access controls.
+
+`Django REST Framework` · `React` · `PostgreSQL` · `Docker` · `Redis` · `Celery`
+
+### PhonePick — Mobile application
+**In development · Academic project**
+
+A smartphone discovery and comparison application, designed to help users choose devices based on their preferences and budget.
 
 ### [Phone Shop API](https://github.com/nuruyql/internship)
+REST API with JWT authentication, product management, filtering, search, pagination and permissions.
 
-A Django REST Framework API with JWT authentication, phone and category management, search, filtering, ordering, pagination, permissions, and image uploads.
+`Python` · `DRF` · `JWT`
 
 ### [Machine Learning Coursework](https://github.com/nuruyql/machinelearning)
+Exploratory data analysis, preprocessing, classification, regression and model evaluation. Achieved 97.4% accuracy in a breast-cancer classification coursework experiment using Random Forest.
 
-Python notebooks covering EDA, preprocessing pipelines, regression, classification, text analysis, feature selection, and model evaluation. A Random Forest reached **0.974 accuracy** in a breast-cancer classification coursework experiment.
+`Pandas` · `scikit-learn` · `Jupyter`
 
 ### [Operating Systems Practicals](https://github.com/nuruyql/oc-practicals)
+Linux experiments covering processes, IPC, synchronization, backup and restore, file deduplication and disk allocation.
 
-Linux backup and restore tools, SHA-256 file deduplication, disk-allocation simulations, and practical work with synchronization, scheduling, and IPC.
+`Linux` · `Bash` · `Python`
 
-## Education
+## Currently learning
 
-**Salymbekov University College**  
-Computer Programming, third year
+- Production-ready backend architecture, API security and deployment
+- Mobile application integration with REST APIs
+- Operating systems and machine learning
 
-## Languages
+## GitHub activity
 
-Kyrgyz, Russian, and English
+[View my repositories](https://github.com/nuruyql?tab=repositories) · [View my contribution activity](https://github.com/nuruyql)
 
-## Contact
+## Education & languages
 
-[Email](mailto:nurbolsuiunbekov62@gmail.com) · [GitHub](https://github.com/nuruyql)
+**Salymbekov University College** — Computer Programming, third year
+
+Kyrgyz · Russian · English
+
+---
+
+<p align="center">Open to backend development and AI/ML internships.<br><a href="mailto:nurbolsuiunbekov62@gmail.com">Let's connect</a></p>
